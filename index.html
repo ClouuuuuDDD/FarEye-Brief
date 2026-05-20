@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarEye Strategic Outreach | Kunj Harjai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;600;800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FE7A65', // FarEye Coral
+                        secondary: '#69CBCC', // FarEye Teal
+                        accent: '#22C55E', // Green
+                        warning: '#F59E0B',
+                        dark: '#1A1A1A',
+                        paper: '#F4F4F4',
+                        white: '#FFFFFF',
+                    },
+                    fontFamily: {
+                        display: ['"Bricolage Grotesque"', 'sans-serif'],
+                        body: ['Inter', 'sans-serif'],
+                        mono: ['"Space Mono"', 'monospace'],
+                    },
+                    boxShadow: {
+                        'brutal': '6px 6px 0px 0px #1A1A1A',
+                        'brutal-lg': '8px 8px 0px 0px #1A1A1A',
+                        'brutal-hover': '2px 2px 0px 0px #1A1A1A',
+                    },
+                    borderWidth: {
+                        '4': '4px',
+                        '6': '6px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :root {
+            --primary: #FE7A65;
+            --secondary: #69CBCC;
+            --accent: #22C55E;
+            --warning: #F59E0B;
+            --dark: #1A1A1A;
+            --paper: #F4F4F4;
+            --white: #FFFFFF;
+        }
+
+        body {
+            background-color: var(--paper);
+            color: var(--dark);
+            overflow-x: hidden;
+            font-family: 'Inter', sans-serif;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
+        }
+
+        * {
+            border-radius: 0 !important;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .font-display {
+            font-family: 'Bricolage Grotesque', sans-serif;
+        }
+
+        .font-mono {
+            font-family: 'Space Mono', monospace;
+        }
+
+        /* Marquee Animation */
+        .marquee-container {
+            overflow: hidden;
+            white-space: nowrap;
+            width: 100vw;
+            border-top: 4px solid var(--dark);
+            border-bottom: 4px solid var(--dark);
+            background: var(--dark);
+            color: var(--white);
+            padding: 12px 0;
+            display: flex;
+        }
+
+        .marquee-content {
+            display: inline-block;
+            animation: marquee 20s linear infinite;
+        }
+
+        @keyframes marquee {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Hover States */
+        .btn-brutal {
+            transition: all 0.1s ease;
+        }
+
+        .btn-brutal:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 8px 8px 0px 0px var(--dark);
+        }
+
+        .btn-brutal:active {
+            transform: translate(2px, 2px);
+            box-shadow: 2px 2px 0px 0px var(--dark);
+        }
+
+        /* Grid Background pattern */
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image:
+                linear-gradient(to right, rgba(26, 26, 26, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(26, 26, 26, 0.05) 1px, transparent 1px);
+        }
+
+        .stamp {
+            transform: rotate(-12deg);
+            display: inline-block;
+        }
+
+        .stamp.alt {
+            transform: rotate(12deg);
+        }
+    </style>
+</head>
+
+<body class="bg-grid relative min-h-screen">
+
+    <!-- Header Marquee -->
+    <div class="fixed top-0 z-50">
+        <div class="marquee-container font-mono text-sm uppercase font-bold tracking-widest">
+            <div class="marquee-content">
+                FY25 Revenue ₹197.5 Cr &nbsp;•&nbsp; 57% EBITDA Improvement &nbsp;•&nbsp; Gartner 2025 Market Guide
+                &nbsp;•&nbsp; Profitability Expected FY26 &nbsp;•&nbsp; Founders in Hurun U40 &nbsp;•&nbsp;
+                FY25 Revenue ₹197.5 Cr &nbsp;•&nbsp; 57% EBITDA Improvement &nbsp;•&nbsp; Gartner 2025 Market Guide
+                &nbsp;•&nbsp; Profitability Expected FY26 &nbsp;•&nbsp; Founders in Hurun U40 &nbsp;•&nbsp;
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+                FY25 Revenue ₹197.5 Cr &nbsp;•&nbsp; 57% EBITDA Improvement &nbsp;•&nbsp; Gartner 2025 Market Guide
+                &nbsp;•&nbsp; Profitability Expected FY26 &nbsp;•&nbsp; Founders in Hurun U40 &nbsp;•&nbsp;
+                FY25 Revenue ₹197.5 Cr &nbsp;•&nbsp; 57% EBITDA Improvement &nbsp;•&nbsp; Gartner 2025 Market Guide
+                &nbsp;•&nbsp; Profitability Expected FY26 &nbsp;•&nbsp; Founders in Hurun U40 &nbsp;•&nbsp;
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTAINER -->
+    <main class="max-w-7xl mx-auto px-6 pt-24 md:pt-32 pb-40 space-y-40">
+
+        <!-- SLIDE 1: INTRODUCTION & HOOK -->
+        <section class="reveal grid grid-cols-1 lg:grid-cols-12 gap-12 items-center min-h-[80vh]">
+            <div class="col-span-1 lg:col-span-5 flex flex-col space-y-8">
+                <!-- Branding -->
+                <div class="inline-flex items-center gap-3">
+                    <div
+                        class="w-12 h-12 bg-primary border-4 border-dark shadow-brutal flex justify-center items-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"
+                            class="w-8 h-8 text-dark fill-current">
+                            <defs>
+                                <mask id="fareye-telescope-mask">
+                                    <rect width="100" height="100" fill="white" />
+                                    <g transform="translate(50, 40) rotate(-20) translate(-50, -40)">
+                                        <polygon points="26,37 44,35 44,45 26,43" fill="black" />
+                                        <polygon points="48,34 68,32 68,48 48,46" fill="black" />
+                                        <rect x="72" y="28" width="14" height="24" rx="2" fill="black" />
+                                    </g>
+                                </mask>
+                            </defs>
+                            <path d="M 50 95 C 35 70, 15 50, 15 40 A 35 35 0 1 1 85 40 C 85 50, 65 70, 50 95 Z"
+                                mask="url(#fareye-telescope-mask)" />
+                            <g transform="translate(50, 40) rotate(-20) translate(-50, -40)">
+                                <rect x="5" y="38" width="15" height="4" rx="1" />
+                                <rect x="21" y="36.5" width="3" height="7" rx="1" />
+                                <path d="M 75 32 L 80 37 M 75 40 L 81 46" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" fill="none" />
+                            </g>
+                        </svg>
+                    </div>
+                    <h1 class="text-4xl font-display font-black tracking-tight">FarEye</h1>
+                </div>
+
+                <div class="space-y-6">
+                    <p
+                        class="font-mono text-xs uppercase tracking-widest bg-dark text-white p-2 inline-block shadow-brutal border-4 border-dark">
+                        Product Internship // Summer 2026</p>
+
+                    <h2 class="text-5xl lg:text-6xl font-display font-black leading-none uppercase">
+                        The Autonomous <br>
+                        <span
+                            class="text-white bg-primary px-2 border-y-4 border-l-4 border-dark shadow-[4px_4px_0_#1A1A1A] inline-block -rotate-1 mt-2">Delivery
+                            Brain</span>
+                    </h2>
+
+                    <div class="bg-white border-4 border-dark p-6 shadow-brutal space-y-4 text-lg">
+                        <p class="font-bold">Hi, I'm Kunj — and here's what stands out about FarEye:</p>
+                        <p class="text-dark/80">You've delivered <strong>26% revenue growth</strong> and <strong>57%
+                                EBITDA improvement</strong> in FY25, with profitability expected in FY26. Recognized by
+                            Gartner for AI-driven last-mile capabilities, your platform is proving that autonomous
+                            delivery technology can scale with strong unit economics.</p>
+                        <p class="text-dark/80">The next unlock is turning this financial and technical proof into
+                            category ownership as the <strong>Autonomous Delivery Brain</strong> enterprises trust.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brutalist Impact Bar Chart -->
+            <div
+                class="col-span-1 lg:col-span-7 bg-white border-4 border-dark p-8 shadow-brutal relative h-full flex flex-col justify-center min-h-[400px]">
+
+                <div class="absolute -top-6 -right-6 stamp z-10">
+                    <div
+                        class="bg-accent text-dark border-4 border-dark px-4 py-2 font-mono font-bold text-lg shadow-brutal">
+                        AI LEADER
+                    </div>
+                </div>
+
+                <div class="font-mono text-sm font-bold uppercase mb-8 border-b-4 border-dark pb-2">Growth & Recognition
+                    Vector</div>
+
+                <div class="space-y-6">
+                    <!-- Bar 1 -->
+                    <div
+                        class="relative w-full h-16 border-4 border-dark bg-paper flex items-center shadow-brutal group">
+                        <div
+                            class="absolute top-0 left-0 h-full bg-primary border-r-4 border-dark w-[100%] origin-left transform scale-x-0 transition-transform duration-1000 bar-fill">
+                        </div>
+                        <div
+                            class="relative z-10 px-4 font-mono font-bold text-white uppercase text-lg w-full flex justify-between">
+                            <span class="mix-blend-difference">Revenue Growth</span>
+                            <span class="mix-blend-difference bg-dark px-2 text-primary">26%</span>
+                        </div>
+                    </div>
+
+                    <!-- Bar 2 -->
+                    <div class="relative w-full h-16 border-4 border-dark bg-paper flex items-center shadow-brutal">
+                        <div
+                            class="absolute top-0 left-0 h-full bg-secondary border-r-4 border-dark w-[80%] origin-left transform scale-x-0 transition-transform duration-1000 delay-150 bar-fill">
+                        </div>
+                        <div
+                            class="relative z-10 px-4 font-mono font-bold text-dark uppercase text-lg w-full flex justify-between">
+                            <span>EBITDA Improvement</span>
+                            <span class="bg-dark text-white px-2">57%</span>
+                        </div>
+                    </div>
+
+                    <!-- Bar 3 -->
+                    <div class="relative w-full h-16 border-4 border-dark bg-paper flex items-center shadow-brutal">
+                        <div
+                            class="absolute top-0 left-0 h-full bg-accent border-r-4 border-dark w-[50%] origin-left transform scale-x-0 transition-transform duration-1000 delay-300 bar-fill">
+                        </div>
+                        <div
+                            class="relative z-10 px-4 font-mono font-bold text-dark uppercase text-lg w-full flex justify-between">
+                            <span>Gartner Recognized</span>
+                            <span>2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 2: INDUSTRY & COMPETITOR LANDSCAPE -->
+        <section class="reveal space-y-12">
+            <div class="max-w-2xl">
+                <h2
+                    class="text-4xl md:text-5xl font-display font-black uppercase mb-6 bg-dark text-white inline-block px-4 py-2 border-4 border-transparent shadow-[6px_6px_0_#FE7A65]">
+                    Competitor Landscape</h2>
+                <div class="bg-white border-4 border-dark p-6 shadow-brutal text-lg space-y-4">
+                    <p>FarEye leads on <strong>AI Autonomy</strong> and <strong>Last-Mile Depth</strong>. Most
+                        competitors are either visibility-first or modular tools.</p>
+                    <p><strong>Key market gap:</strong> enterprises need an autonomous delivery platform that combines
+                        AI decisioning with proven unit economics.</p>
+                </div>
+            </div>
+
+            <!-- 2x2 Matrix & Features -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+                <!-- 2x2 Matrix -->
+                <div
+                    class="col-span-1 lg:col-span-8 bg-paper border-4 border-dark p-4 shadow-brutal relative min-h-[500px] h-[500px]">
+                    <div class="w-full h-full border-4 border-dark bg-white relative overflow-hidden">
+                        <!-- Grid Lines -->
+                        <div
+                            class="absolute top-1/2 left-0 w-full border-t-4 border-dark border-dashed -translate-y-1/2">
+                        </div>
+                        <div
+                            class="absolute top-0 left-1/2 h-full border-l-4 border-dark border-dashed -translate-x-1/2">
+                        </div>
+
+                        <!-- Axes Labels -->
+                        <div
+                            class="absolute top-4 left-1/2 -translate-x-1/2 bg-white px-2 font-mono text-xs font-bold z-10 text-center uppercase">
+                            Autonomous AI<br>Platform Architecture</div>
+                        <div
+                            class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-white px-2 font-mono text-xs font-bold z-10 text-center uppercase">
+                            Modular</div>
+                        <div
+                            class="absolute top-1/2 right-4 -translate-y-1/2 bg-white px-2 font-mono text-xs font-bold z-10 text-right uppercase">
+                            Profitability Path<br>Trajectory</div>
+                        <div
+                            class="absolute top-1/2 left-4 -translate-y-1/2 bg-white px-2 font-mono text-xs font-bold z-10 text-left uppercase">
+                            Growth-Only</div>
+
+                        <!-- Quadrant Labels -->
+                        <div
+                            class="absolute top-6 right-6 text-primary/20 font-display text-4xl font-black uppercase z-0 pointer-events-none">
+                            Leaders</div>
+                        <div
+                            class="absolute top-6 left-6 text-dark/10 font-display text-4xl font-black uppercase z-0 pointer-events-none">
+                            Visionaries</div>
+                        <div
+                            class="absolute bottom-6 right-6 text-dark/10 font-display text-4xl font-black uppercase z-0 pointer-events-none">
+                            Challengers</div>
+                        <div
+                            class="absolute bottom-6 left-6 text-dark/10 font-display text-4xl font-black uppercase z-0 pointer-events-none">
+                            Niche</div>
+
+                        <!-- Markers -->
+                        <!-- FarEye Marker -->
+                        <div class="absolute top-[20%] left-[80%] -translate-x-1/2 -translate-y-1/2 group z-20">
+                            <div
+                                class="bg-primary w-6 h-6 border-4 border-dark shadow-[4px_4px_0_#1A1A1A] transition-transform group-hover:scale-125 relative z-10">
+                            </div>
+                            <span
+                                class="absolute top-1/2 right-full -translate-y-1/2 mr-4 font-bold bg-white px-2 py-1 border-2 border-dark text-sm z-30 uppercase whitespace-nowrap shadow-[2px_2px_0_#1A1A1A]">FarEye</span>
+                        </div>
+
+                        <!-- Locus Marker -->
+                        <div class="absolute top-[15%] left-[88%] -translate-x-1/2 -translate-y-1/2 group z-20">
+                            <div
+                                class="bg-dark w-5 h-5 border-4 border-dark transition-transform group-hover:scale-125 relative z-10">
+                            </div>
+                            <span
+                                class="absolute top-full left-1/2 -translate-x-1/2 mt-3 font-bold bg-white px-2 py-0.5 border-2 border-dark text-xs z-30 uppercase whitespace-nowrap">Locus</span>
+                        </div>
+
+                        <!-- Shipsy Marker -->
+                        <div class="absolute top-[45%] left-[70%] -translate-x-1/2 -translate-y-1/2 group z-20">
+                            <div
+                                class="bg-dark w-5 h-5 border-4 border-dark transition-transform group-hover:scale-125 relative z-10">
+                            </div>
+                            <span
+                                class="absolute top-full left-1/2 -translate-x-1/2 mt-3 font-bold bg-white px-2 py-0.5 border-2 border-dark text-xs z-30 uppercase whitespace-nowrap">Shipsy</span>
+                        </div>
+
+                        <!-- Bringg Marker -->
+                        <div class="absolute top-[75%] left-[75%] -translate-x-1/2 -translate-y-1/2 group z-20">
+                            <div
+                                class="bg-dark w-5 h-5 border-4 border-dark transition-transform group-hover:scale-125 relative z-10">
+                            </div>
+                            <span
+                                class="absolute top-full left-1/2 -translate-x-1/2 mt-3 font-bold bg-white px-2 py-0.5 border-2 border-dark text-xs z-30 uppercase whitespace-nowrap">Bringg</span>
+                        </div>
+
+                        <!-- project44 Marker -->
+                        <div class="absolute top-[80%] left-[25%] -translate-x-1/2 -translate-y-1/2 group z-20">
+                            <div
+                                class="bg-dark w-5 h-5 border-4 border-dark transition-transform group-hover:scale-125 relative z-10">
+                            </div>
+                            <span
+                                class="absolute top-full left-1/2 -translate-x-1/2 mt-3 font-bold bg-white px-2 py-0.5 border-2 border-dark text-xs z-30 uppercase whitespace-nowrap">project44</span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Feature Snapshot -->
+                <div class="col-span-1 lg:col-span-4 flex flex-col justify-center space-y-6">
+                    <div class="font-display text-2xl font-black uppercase border-b-4 border-dark pb-2">At a Glance
+                    </div>
+
+                    <div class="bg-white border-4 border-dark p-4 shadow-brutal flex items-center justify-between">
+                        <span class="font-bold uppercase text-sm">AI-First Platform</span>
+                        <div class="flex gap-2">
+                            <span
+                                class="bg-primary text-white font-mono text-xs px-2 py-1 border-2 border-dark font-bold">FarEye:
+                                YES</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border-4 border-dark p-4 shadow-brutal flex items-center justify-between">
+                        <span class="font-bold uppercase text-sm w-1/2">Gartner Last-Mile Guide '25</span>
+                        <div class="flex gap-2">
+                            <span
+                                class="bg-primary text-white font-mono text-xs px-2 py-1 border-2 border-dark font-bold">FarEye:
+                                YES</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border-4 border-dark p-4 shadow-brutal flex items-center justify-between">
+                        <span class="font-bold uppercase text-sm">EBITDA & REVENUE Improvement</span>
+                        <div class="flex gap-2">
+                            <span
+                                class="bg-secondary text-dark font-mono text-xs px-2 py-1 border-2 border-dark font-bold">EBITDA:
+                                57%</span>
+                            <span
+                                class="bg-paper text-dark/50 font-mono text-xs px-2 py-1 border-2 border-dark border-dashed font-bold hidden xl:inline">REVENUE:
+                                26%</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SLIDE 3: STRATEGIC ANALYSIS -->
+        <section class="reveal space-y-12">
+            <div class="flex justify-between items-end mb-6">
+                <h2
+                    class="text-4xl md:text-5xl font-display font-black uppercase bg-dark text-white inline-block px-4 py-2 shadow-[6px_6px_0_#69CBCC]">
+                    Strategic Analysis</h2>
+                <div
+                    class="hidden md:block font-mono font-bold text-lg border-4 border-dark px-4 py-2 bg-white shadow-brutal stamp alt">
+                    SWOT + DRIVERS
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <!-- SWOT Matrix -->
+                <div
+                    class="col-span-1 lg:col-span-8 grid grid-cols-1 md:grid-cols-2 bg-white border-4 border-dark shadow-brutal">
+
+                    <!-- Strengths -->
+                    <div
+                        class="p-6 border-b-4 md:border-b-0 md:border-r-4 border-dark border-dashed bg-primary/10 relative h-full">
+                        <div class="font-display font-black text-2xl uppercase mb-4 text-primary">Strengths</div>
+                        <ul class="space-y-3 font-bold text-sm">
+                            <li class="flex items-start gap-2"><i data-feather="check-square"
+                                    class="text-primary mt-1 w-4 h-4 shrink-0"></i> AI-first platform with Gartner
+                                recognition.</li>
+                            <li class="flex items-start gap-2"><i data-feather="check-square"
+                                    class="text-primary mt-1 w-4 h-4 shrink-0"></i> Strong financial trajectory (26%
+                                Rev, 57% EBITDA).</li>
+                            <li class="flex items-start gap-2"><i data-feather="check-square"
+                                    class="text-primary mt-1 w-4 h-4 shrink-0"></i> Global footprint; deep last-mile
+                                expertise.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Weaknesses -->
+                    <div class="p-6 border-b-4 border-dark border-dashed bg-warning/10 h-full">
+                        <div class="font-display font-black text-2xl uppercase mb-4 text-warning">Weaknesses</div>
+                        <ul class="space-y-3 font-bold text-sm">
+                            <li class="flex items-start gap-2"><i data-feather="alert-octagon"
+                                    class="text-warning mt-1 w-4 h-4 shrink-0"></i> Profitability milestone pending
+                                (FY26 expected).</li>
+                            <li class="flex items-start gap-2"><i data-feather="alert-octagon"
+                                    class="text-warning mt-1 w-4 h-4 shrink-0"></i> Scale gap compared to Locus (1.5B+
+                                dataset).</li>
+                            <li class="flex items-start gap-2"><i data-feather="alert-octagon"
+                                    class="text-warning mt-1 w-4 h-4 shrink-0"></i> Segmented as "last-mile specialist"
+                                potentially limiting enterprise breadth.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Opportunities -->
+                    <div
+                        class="p-6 border-b-4 md:border-b-0 md:border-r-4 border-dark border-dashed bg-secondary/10 h-full">
+                        <div class="font-display font-black text-2xl uppercase mb-4 text-secondary">Opportunities</div>
+                        <ul class="space-y-3 font-bold text-sm">
+                            <li class="flex items-start gap-2"><i data-feather="target"
+                                    class="text-secondary mt-1 w-4 h-4 shrink-0"></i> Profitability achievement unlocks
+                                enterprise trust.</li>
+                            <li class="flex items-start gap-2"><i data-feather="target"
+                                    class="text-secondary mt-1 w-4 h-4 shrink-0"></i> Leverage AI autonomy vs modular
+                                competitors.</li>
+                            <li class="flex items-start gap-2"><i data-feather="target"
+                                    class="text-secondary mt-1 w-4 h-4 shrink-0"></i> Expand AI Insights product
+                                utilizing delivery data.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Threats -->
+                    <div class="p-6 bg-amber/10 h-full">
+                        <div class="font-display font-black text-2xl uppercase mb-4 text-amber">Threats</div>
+                        <ul class="space-y-3 font-bold text-sm">
+                            <li class="flex items-start gap-2"><i data-feather="zap"
+                                    class="text-amber mt-1 w-4 h-4 shrink-0"></i> Locus pushing unified agentic
+                                narrative.</li>
+                            <li class="flex items-start gap-2"><i data-feather="zap"
+                                    class="text-amber mt-1 w-4 h-4 shrink-0"></i> project44 & visibility players moving
+                                to execution.</li>
+                            <li class="flex items-start gap-2"><i data-feather="zap"
+                                    class="text-amber mt-1 w-4 h-4 shrink-0"></i> Macro budgets squeezing software
+                                spend.</li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <!-- Driver Buckets -->
+                <div class="col-span-1 lg:col-span-4 flex flex-col gap-6">
+                    <!-- User Driver -->
+                    <div
+                        class="bg-white border-4 border-primary p-5 shadow-brutal flex flex-col items-start hover:-translate-y-1 hover:-translate-x-1 hover:shadow-brutalhover transition-all">
+                        <div class="bg-primary border-2 border-dark p-2 mb-4"><i data-feather="users"
+                                class="text-white"></i></div>
+                        <h3 class="font-display font-black text-lg uppercase mb-2">User Driver</h3>
+                        <p class="text-sm font-semibold">Supply chain leaders need autonomous decisioning to reduce
+                            costs and hit SLAs. OTD impacts retention.</p>
+                    </div>
+
+                    <!-- Product Driver -->
+                    <div
+                        class="bg-white border-4 border-secondary p-5 shadow-brutal flex flex-col items-start hover:-translate-y-1 hover:-translate-x-1 hover:shadow-brutalhover transition-all">
+                        <div class="bg-secondary border-2 border-dark p-2 mb-4"><i data-feather="cpu"
+                                class="text-dark"></i></div>
+                        <h3 class="font-display font-black text-lg uppercase mb-2">Product Driver</h3>
+                        <p class="text-sm font-semibold">AI-first architecture enables predictive routing unmatched by
+                            legacy modular tools.</p>
+                    </div>
+
+                    <!-- Market Driver -->
+                    <div
+                        class="bg-white border-4 border-accent p-5 shadow-brutal flex flex-col items-start hover:-translate-y-1 hover:-translate-x-1 hover:shadow-brutalhover transition-all">
+                        <div class="bg-accent border-2 border-dark p-2 mb-4"><i data-feather="trending-up"
+                                class="text-dark"></i></div>
+                        <h3 class="font-display font-black text-lg uppercase mb-2">Market Driver</h3>
+                        <p class="text-sm font-semibold">Enterprises prioritize paths to profitability. Last-Mile Market
+                            jumping to <span class="font-mono bg-dark text-white px-1 font-bold">$324B by 2029</span>.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SLIDE 4: CORE INSIGHT -->
+        <section class="reveal space-y-16">
+            <h2
+                class="text-4xl md:text-5xl font-display font-black uppercase text-center mx-auto bg-dark text-white inline-block px-4 py-2 border-4 border-transparent shadow-[6px_6px_0_#FE7A65] block w-max">
+                Synthesis & Opportunities</h2>
+
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <!-- Insight Box -->
+                <div class="w-full lg:w-1/2 bg-white border-4 border-primary p-8 shadow-[8px_8px_0_#1A1A1A] relative">
+                    <div
+                        class="absolute -top-5 -left-5 stamp shadow-brutal bg-dark text-white font-mono font-bold px-3 py-1 border-4 border-dark">
+                        KEY INSIGHT</div>
+
+                    <h3 class="font-display font-black text-3xl uppercase leading-tight mb-4 mt-4">
+                        The gap is category ownership, not capability.
+                    </h3>
+                    <p class="text-lg font-medium leading-relaxed">
+                        FarEye has proven financial health and AI leadership. Enterprises need to see FarEye not just as
+                        a last-mile tool, but as the <strong>Autonomous Delivery Brain</strong> that drives
+                        profitability and customer loyalty. The unlock is leveraging the FY26 profitability milestone to
+                        win enterprise trust against larger rivals.
+                    </p>
+                </div>
+
+                <!-- Arrow Logic Area -->
+                <div class="hidden lg:flex justify-center items-center">
+                    <svg width="60" height="40" viewBox="0 0 60 40" fill="none" stroke="#1A1A1A" stroke-width="4">
+                        <path d="M0 20 H56 M40 4 L56 20 L40 36" />
+                    </svg>
+                </div>
+
+                <!-- Opportunity Cards -->
+                <div class="w-full lg:w-1/2 flex flex-col gap-6 relative">
+
+                    <div class="absolute -top-8 -right-8 stamp alt z-20 hover:scale-110 transition-transform">
+                        <div
+                            class="bg-primary text-white border-4 border-dark px-3 py-1 font-mono font-bold shadow-brutal">
+                            EXPLORE</div>
+                    </div>
+
+                    <!-- Zone 1 -->
+                    <div
+                        class="bg-white border-l-8 border-y-4 border-r-4 border-secondary p-6 shadow-brutal ml-0 lg:-ml-12 hover:-translate-x-2 transition-transform">
+                        <div class="flex items-center gap-4 mb-2">
+                            <div class="bg-secondary p-2 border-2 border-dark"><i data-feather="dollar-sign"></i></div>
+                            <h4 class="font-display font-black text-xl uppercase">Profitability-First Messaging</h4>
+                        </div>
+                        <p class="text-sm font-semibold text-dark/80 pl-16">Use FY26 milestone to differentiate on
+                            financial stability and unit economics.</p>
+                    </div>
+
+                    <!-- Zone 2 -->
+                    <div
+                        class="bg-white border-l-8 border-y-4 border-r-4 border-primary p-6 shadow-brutal ml-0 lg:ml-0 hover:-translate-x-2 transition-transform z-10">
+                        <div class="flex items-center gap-4 mb-2">
+                            <div class="bg-primary text-white p-2 border-2 border-dark"><i data-feather="cpu"></i></div>
+                            <h4 class="font-display font-black text-xl uppercase">Autonomous AI Narrative</h4>
+                        </div>
+                        <p class="text-sm font-semibold text-dark/80 pl-16">Position FarEye as the true AI-native
+                            platform vs. competitors adding AI as feature.</p>
+                    </div>
+
+                    <!-- Zone 3 -->
+                    <div
+                        class="bg-white border-l-8 border-y-4 border-r-4 border-accent p-6 shadow-brutal ml-0 lg:ml-12 hover:-translate-x-2 transition-transform">
+                        <div class="flex items-center gap-4 mb-2">
+                            <div class="bg-accent p-2 border-2 border-dark"><i data-feather="package"></i></div>
+                            <h4 class="font-display font-black text-xl uppercase">End-to-End Expansion</h4>
+                        </div>
+                        <p class="text-sm font-semibold text-dark/80 pl-16">Extend beyond last-mile perception to own
+                            full delivery orchestration capabilities.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 5: CTA -->
+        <section class="reveal pt-12 pb-24">
+            <div
+                class="max-w-3xl mx-auto bg-white border-6 border-dark shadow-[12px_12px_0_#1A1A1A] relative text-center">
+
+                <div class="h-3 w-full bg-primary border-b-6 border-dark block"></div>
+
+                <div class="p-10 md:p-16 space-y-8">
+                    <h2 class="font-display font-black text-3xl md:text-5xl uppercase leading-none">
+                        This is a space I'd genuinely love to explore deeper.
+                    </h2>
+
+                    <p class="text-xl md:text-2xl font-medium">
+                        I'm currently looking for an internship for Summer 2026, and would be excited to work on
+                        problems like this with your team.
+                    </p>
+
+                    <div
+                        class="bg-paper border-4 border-dark border-dashed p-6 text-left max-w-sm mx-auto shadow-brutal mt-8">
+                        <p class="font-display font-black text-2xl uppercase">Kunj Harjai</p>
+                        <p class="font-mono font-bold mt-2">Kunj.24141@sscbs.du.ac.in</p>
+                        <p class="font-mono font-bold">+91 93 109 29 096</p>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row justify-center items-center gap-6 pt-8">
+                        <a href="https://www.linkedin.com/in/kunjharjai/" target="_blank" rel="noopener noreferrer"
+                            class="btn-brutal bg-secondary text-dark border-4 border-dark px-6 py-4 font-mono font-bold uppercase shadow-brutal w-full sm:w-auto flex justify-center items-center gap-2">
+                            LinkedIn <i data-feather="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://calendly.com/kunjharjai13/30min" target="_blank" rel="noopener noreferrer"
+                            class="btn-brutal bg-primary text-white border-4 border-dark px-6 py-4 font-mono font-bold uppercase shadow-brutal w-full sm:w-auto flex justify-center items-center gap-2">
+                            Schedule a 15-min Chat <i data-feather="clock" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white py-12 border-t-8 border-primary text-center">
+        <p class="font-mono text-sm tracking-widest uppercase">Kunj Harjai • FarEye Strategic Deck • Summer 2026</p>
+    </footer>
+
+    <script>
+        // Initialize Feather Icons
+        feather.replace();
+
+        // Scroll Reveal Logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const revealOnScroll = () => {
+                const windowHeight = window.innerHeight;
+                const elementVisible = 100;
+
+                reveals.forEach((reveal) => {
+                    const elementTop = reveal.getBoundingClientRect().top;
+                    if (elementTop < windowHeight - elementVisible) {
+                        reveal.classList.add('active');
+                    }
+                });
+            };
+
+            // Initial firing
+            revealOnScroll();
+            window.addEventListener('scroll', revealOnScroll);
+
+            // Animate Bar Charts when visible
+            const barChartContainer = document.querySelector('.bar-fill').closest('section');
+            const bars = document.querySelectorAll('.bar-fill');
+            let barsAnimated = false;
+
+            const animateBarsOnScroll = () => {
+                if (barsAnimated) return;
+                const elementTop = barChartContainer.getBoundingClientRect().top;
+                if (elementTop < window.innerHeight - 100) {
+                    bars.forEach(bar => bar.style.transform = 'scaleX(1)');
+                    barsAnimated = true;
+                }
+            };
+
+            animateBarsOnScroll();
+            window.addEventListener('scroll', animateBarsOnScroll);
+        });
+    </script>
+</body>
+
+</html>
